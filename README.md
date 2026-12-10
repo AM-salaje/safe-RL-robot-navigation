@@ -59,7 +59,7 @@ used in training: the controller runs with the weights it learned in the arena, 
 
 ## Status
 
-The paper is in preparation. I will release the code and the full results together
+The paper is in final preparation. I will release the code and the full results together
 with the arXiv preprint.
 
 ## Built with
