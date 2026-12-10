@@ -11,7 +11,7 @@ model predictive control, deep RL (TD3), differentiable optimization, zero-shot
 generalization, mobile robot navigation.
 
 <p align="center"><img src="media/arena_learned_10_episodes.gif" width="440"></p>
-<p align="center"><em>The learned controller in ten test episodes, with more obstacles than during
+<p align="center"><em>The learned controller in unseen test episodes, with more obstacles than during
 training (6 moving and 4 static).</em></p>
 
 ## What I did
