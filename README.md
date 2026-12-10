@@ -10,9 +10,9 @@ still works in environments it has never seen.
 model predictive control, deep RL (TD3), differentiable optimization, zero-shot
 generalization, mobile robot navigation.
 
-<p align="center"><img src="media/crossing_weaving_learned.gif" width="480"></p>
-<p align="center"><em>The robot crossing two lanes of weaving traffic. This environment was never
-used in training: the controller runs with the weights it learned in the arena, unchanged.</em></p>
+<p align="center"><img src="media/arena_learned_10_episodes.gif" width="440"></p>
+<p align="center"><em>The learned controller in ten test episodes, with more obstacles than during
+training (6 moving and 4 static).</em></p>
 
 ## What I did
 
@@ -27,7 +27,10 @@ obstacles differently, so the weights can't overfit to one layout. What comes ou
 end is still a normal NMPC: it keeps its constraints, and its 9 parameters can be read
 and understood.
 
-<p align="center"><img src="media/method_diagram.png" width="760"></p>
+<p align="center"><img src="media/how_it_learns.gif" width="100%"></p>
+<p align="center"><em>Left: a real run of the learned controller, with the path it plans in blue.
+Right: an illustration of the training. The critic learns from the robot's experience and
+sends back a gradient that adjusts the controller.</em></p>
 
 <details>
 <summary><b>Model details</b></summary>
@@ -48,11 +51,11 @@ and understood.
 
 </details>
 
-## Learned weights in a denser arena
+## A new environment, without retraining
 
-<p align="center"><img src="media/arena_learned_10_episodes.gif" width="420"></p>
-<p align="center"><em>Ten test episodes with more obstacles than during training
-(6 moving and 4 static).</em></p>
+<p align="center"><img src="media/crossing_weaving_learned.gif" width="480"></p>
+<p align="center"><em>The robot crossing two lanes of weaving traffic. This environment was never
+used in training: the controller runs with the weights it learned in the arena, unchanged.</em></p>
 
 ## Status
 
